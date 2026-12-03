@@ -12492,3 +12492,16 @@ pre {
     .proj-link:focus-visible .proj-media,
     .proj-link:hover .proj-arrow{transform:none}
 }
+
+/* about me section*/
+.about-more{display:inline-block;text-decoration:none}
+.about-more:hover,
+.about-more:focus-visible{text-decoration:none}
+.about-more .proj-go{display:inline-block;margin-top:20px}
+@media (hover:hover) and (pointer:fine){
+    .about-more:hover .proj-arrow{transform:translateX(4px)}
+}
+.about-more:focus-visible{outline:2px solid #ff7a57;outline-offset:4px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){
+    .about-more:hover .proj-arrow{transform:none}
+}
