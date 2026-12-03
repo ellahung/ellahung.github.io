@@ -12252,7 +12252,6 @@ pre {
 .header {
     height: 94vh;
     min-height: 650px;
-    border-bottom: 1px solid #dee2e6;
 }
 
 .header .container {
