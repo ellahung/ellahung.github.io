@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Start your development with Steller landing page.">
+    <meta name="author" content="Devcrud">
+    <title>About Ella Hung</title>
+    <!-- font icons -->
+    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
+    <!-- Bootstrap + Steller main styles -->
+    <link rel="stylesheet" href="assets/css/steller.css">
+<style>
+    .about-page{padding-top:140px;padding-bottom:96px}
+    .about-intro{max-width:760px}
+    .about-hello{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+    .about-avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#e9ecef;flex:none}
+    .about-hello p{margin:0;font-size:16px;color:#6c757d}
+    .about-intro h1{font-size:36px;line-height:1.25;font-weight:600;color:#343a40;margin:0 0 24px}
+    .about-intro p.body{font-size:17px;line-height:1.7;color:#495057;margin:0 0 16px;max-width:40em}
+    .about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:28px}
+    .about-link{font-size:15px;font-weight:600;color:#343a40}
+    .about-link:hover{color:#d9623f;text-decoration:none}
+    .about-block{margin-top:96px}
+    .about-block .subtitle{margin-bottom:4px}
+    .about-block h2{font-size:28px;font-weight:600;color:#343a40;margin:0 0 28px}
+    .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+    .stat{display:flex;flex-direction:column;background:#f8f6f3;border-radius:20px;padding:28px}
+    .stat-num{font-size:44px;line-height:1.1;font-weight:600;color:#343a40}
+    .stat-num small{font-size:24px;color:#6c757d;font-weight:400}
+    .stat-label{margin-top:8px;font-size:16px;line-height:1.5;color:#495057;min-height:3em}
+    .stat-more{margin-top:16px}
+    .stat-more-title{font-size:13px;color:#6c757d;margin:0 0 8px}
+    .stat-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+    .stat-chips li{font-size:13px;padding:3px 11px;border-radius:999px;background:#ffdad0;border:1px solid #ffbaa8;color:#c4401c}
+    .stats-hint{margin-top:12px;font-size:13px;color:#adb5bd}
+    .jobs{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+    .job{background:#fff;border:1px solid #dee2e6;border-radius:20px;padding:28px 32px;transition:transform .3s ease, box-shadow .3s ease}
+    .job-org{font-size:20px;font-weight:600;color:#343a40;margin:0 0 10px}
+    .job-role{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:16px;color:#495057;margin:0 0 4px}
+    .job-date{font-size:14px;color:#6c757d}
+    .job-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+    .job-tags li{font-size:13px;padding:3px 11px;border-radius:999px;background:#f8f9fa;border:1px solid #dee2e6;color:#495057}
+
+    @media (hover:hover) and (pointer:fine){
+        .stat-more{max-height:0;opacity:0;overflow:hidden;margin-top:0;transition:max-height .45s ease .1s, opacity .35s ease .1s, margin-top .45s ease .1s}
+        .stats-wrap:hover .stat-more,
+        .stats-wrap:focus-within .stat-more{max-height:140px;opacity:1;margin-top:16px}
+        .stats-wrap:hover .stats-hint{visibility:hidden}
+      .job:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,.06)}
+    }
+
+    @media (hover:none),(pointer:coarse){
+        .stats-hint{display:none}
+    }
+
+    @media (max-width:860px){
+        .about-page{padding-top:110px;padding-bottom:64px}
+        .about-intro h1{font-size:28px}
+        .stats{grid-template-columns:1fr}
+        .stat-label{min-height:0}
+        .job{padding:22px}
+        .about-block{margin-top:64px}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      .stat,.job,.stat-more{transition:none}
+      .stat:hover,.job:hover{transform:none}
+    }
+</style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="40">
+
+<!-- Page navigation -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top" data-spy="affix" data-offset-top="0">
+    <div class="container">
+        <a class="navbar-brand" href="#"><img src="assets/imgs/others/logo.svg" alt=""></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto align-items-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#portfolio">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- End of page navibation -->
+
+<!-- Page Header -->
+<main class="about-page">
+<div class="container">
+
+    <!-- Intro -->
+    <section class="about-intro">
+        <div class="about-hello">
+<!--            <img class="about-avatar" src="assets/imgs/others/ella-photo.jpg" alt="Ella Hung">-->
+            <p>Hello! Nice to meet you.</p>
+        </div>
+        <h1>I'm Ella, a researcher who used to be a bank engineer.</h1>
+        <p class="body">
+            I studied business, then spent two years at SYSTEX, first as an intern and then as a full-stack engineer on projects for two of Taiwan's leading banks.
+            The part I liked most wasn't the code. It was calling clients to work out what they actually needed, which is why I did an MSc in UX and Service Design at Loughborough.
+        </p>
+        <p class="body">
+            Now I'm looking for research, service design and product roles in the UK and Europe, where I can talk to the people who use a service and help a team build what they need.
+        </p>
+        <p class="body">
+            Off the clock I cook a lot, and I'm a big tofu lover. My unofficial ambition is to become Europe's tofu and soybean ambassador.
+            I love meeting new people, so feel free to say hello.
+        </p>
+        <div class="about-actions">
+            <a class="btn btn-primary rounded" href="assets/files/Chen-Ling,Hung.pdf" download="Ella-Hung-CV.pdf">Resume</a>
+            <a class="about-icon" href="https://www.linkedin.com/in/ellahung" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ti-linkedin"></i></a>
+            <a class="about-icon" href="mailto:hungella93@gmail.com" aria-label="Email"><i class="ti-email"></i></a>
+        </div>
+    </section>
+
+    <!-- Fun stats -->
+    <section class="about-block" aria-labelledby="stats-title">
+        <h6 class="subtitle">Fun stats</h6>
+        <h2 id="stats-title">A few numbers about me</h2>
+        <div class="stats-wrap" tabindex="0">
+            <ul class="stats">
+                <li class="stat">
+                    <div class="stat-num">18</div>
+                    <div class="stat-label">Places I've travelled to</div>
+                    <div class="stat-more">
+                        <p class="stat-more-title">3 I've called home</p>
+                        <ul class="stat-chips"><li>Taiwan</li><li>Ireland</li><li>UK</li></ul>
+                    </div>
+                </li>
+                <li class="stat">
+                    <div class="stat-num">8 <small>/ 17</small></div>
+                    <div class="stat-label">Bucket list items ticked off</div>
+                    <div class="stat-more">
+                        <p class="stat-more-title">Favourites so far</p>
+                        <ul class="stat-chips"><li>Bungee jump</li><li>Paragliding</li><li>Speedboat</li></ul>
+                    </div>
+                </li>
+                <li class="stat">
+                    <div class="stat-num">28</div>
+                    <div class="stat-label">People I've interviewed or tested designs with</div>
+                    <div class="stat-more">
+                        <p class="stat-more-title">Including</p>
+                        <ul class="stat-chips"><li>Council staff</li><li>Football fans</li><li>Students</li><li>Prototype testers</li></ul>
+                    </div>
+                </li>
+            </ul>
+            <p class="stats-hint">Hover for a little more</p>
+        </div>
+    </section>
+
+    <!-- Work experience -->
+    <section class="about-block" aria-labelledby="work-title">
+        <h6 class="subtitle">Work experience</h6>
+        <h2 id="work-title">The journey so far</h2>
+        <ol class="jobs">
+            <li class="job">
+                <p class="job-org">Loughborough University, UK</p>
+                <p class="job-role"><span>MSc UX and Service Design (Merit)</span><span class="job-date">2025 – 2026</span></p>
+                <ul class="job-tags"><li>Client projects</li><li>Research</li><li>Service design</li></ul>
+            </li>
+            <li class="job">
+                <p class="job-org">Lotts &amp; Co, Dublin</p>
+                <p class="job-role"><span>Retail and barista assistant</span><span class="job-date">Oct 2024 – Aug 2025</span></p>
+                <ul class="job-tags"><li>Working holiday</li><li>Customer service</li><li>Retail</li></ul>
+            </li>
+            <li class="job">
+                <p class="job-org">SYSTEX, Taipei</p>
+                <p class="job-role"><span>Full-stack engineer</span><span class="job-date">Jul 2023 – Sep 2024</span></p>
+                <p class="job-role"><span>Software engineer intern</span><span class="job-date">Aug 2022 – Jun 2023</span></p>
+                <ul class="job-tags"><li>Banking</li><li>B2B</li><li>Agile</li></ul>
+            </li>
+        </ol>
+    </section>
+
+</div>
+</main>
+
+<!-- Page Footer -->
+<footer class="page-footer">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-sm-6">
+                <p>Copyright
+                    <script>document.write(new Date().getFullYear())</script>
+                    Ella Hung
+                </p>
+            </div>
+            <div class="col-sm-6">
+                <div class="socials">
+                    <a class="social-item" href="https://www.linkedin.com/in/ellahung" target="_blank"><i
+                            class="ti-linkedin"></i></a>
+                    <a class="social-item" href="https://github.com/ellahung" target="_blank"><i class="ti-github"></i></a>
+                    <a class="social-item" href="mailto:hungella93@gmail.com"><i class="ti-email"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- End of page footer -->
+
+<!-- core  -->
+<script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
+<script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
+<!-- bootstrap 3 affix -->
+<script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+
+<!-- steller js -->
+<script src="assets/js/steller.js"></script>
+
+</body>
+</html>
