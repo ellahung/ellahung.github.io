@@ -5164,10 +5164,11 @@ input[type="button"].btn-block {
     color: rgba(0, 0, 0, 0.3);
 }
 
+/*, .navbar-light .navbar-nav .nav-link.active */
 .navbar-light .navbar-nav .show > .nav-link,
 .navbar-light .navbar-nav .active > .nav-link,
-.navbar-light .navbar-nav .nav-link.show,
-.navbar-light .navbar-nav .nav-link.active {
+.navbar-light .navbar-nav .nav-link.show
+{
     color: rgba(0, 0, 0, 0.9);
 }
 
@@ -12160,9 +12161,9 @@ pre {
     transition: all 0.3s;
 }
 
-.navbar .navbar-nav .nav-link.active {
-    color: #ff7a57;
-}
+/*.navbar .navbar-nav .nav-link.active {*/
+/*    color: #ff7a57;*/
+/*}*/
 
 .navbar .navbar-nav .btn {
     min-width: 120px;
