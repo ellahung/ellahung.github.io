@@ -11,75 +11,7 @@
     <!-- Bootstrap + Steller main styles -->
     <link rel="stylesheet" href="assets/vendors/bootstrap/bootstrap-custom.css">
     <link rel="stylesheet" href="assets/css/steller.css">
-<style>
-    .about-page{padding-top:140px;padding-bottom:96px}
-    .about-intro{max-width:760px}
-    .about-hello{display:flex;align-items:center;gap:16px;margin-bottom:16px}
-    .about-avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#e9ecef;flex:none}
-    .about-hello p{margin:0;font-size:16px;color:#6c757d}
-    .about-intro h1{font-size:36px;line-height:1.25;font-weight:600;color:#343a40;margin:0 0 24px}
-    .about-intro p.body{font-size:17px;line-height:1.7;color:#495057;margin:0 0 16px;max-width:40em}
-    .about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px}
-    .about-actions .socials{margin-left:-5px}
-    .about-link{font-size:15px;font-weight:600;color:#343a40}
-    .about-link:hover{color:#d9623f;text-decoration:none}
-    .about-block{margin-top:96px}
-    .about-block .subtitle{margin-bottom:4px}
-    .about-block h2{font-size:28px;font-weight:600;color:#343a40;margin:0 0 28px}
-    .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
-    .stat{display:flex;flex-direction:column;background:#f8f6f3;border-radius:20px;padding:28px}
-    .stat-num{font-size:44px;line-height:1.1;font-weight:600;color:#343a40}
-    .stat-num small{font-size:24px;color:#6c757d;font-weight:400}
-    .stat-label{margin-top:8px;font-size:16px;line-height:1.5;color:#495057;min-height:3em}
-    .stat-more{margin-top:16px}
-    .stat-more-title{font-size:13px;color:#6c757d;margin:0 0 8px}
-    .stat-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-    .stat-chips li{font-size:13px;padding:3px 11px;border-radius:999px;background:#ffdad0;border:1px solid #ffbaa8;color:#c4401c}
-    .stats-hint{margin-top:12px;font-size:13px;color:#adb5bd}
-    .jobs{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-    .job{background:#fff;border:1px solid #dee2e6;border-radius:20px;padding:28px 32px;transition:transform .3s ease, box-shadow .3s ease}
-    .job-org{font-size:20px;font-weight:600;color:#343a40;margin:0 0 10px}
-    .job-role{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:16px;color:#495057;margin:0 0 4px}
-    .job-date{font-size:14px;color:#6c757d}
-    .job-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
-    .job-tags li{font-size:13px;padding:3px 11px;border-radius:999px;background:#f8f9fa;border:1px solid #dee2e6;color:#495057}
-    .job-points{margin:12px 0 0;padding-left:20px;font-size:16px;line-height:1.6;color:#495057}
-    .job-points li{margin-bottom:6px}
-    .job-role-next{margin-top:18px}
-    .job-award{display:inline-block;margin:12px 0 0;font-size:13px;padding:4px 12px;border-radius:999px;background:#ffdad0;border:1px solid #ffbaa8;color:#c4401c}
-    .about-block-tight{margin-top:64px}
-    .certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
-    .cert{background:#f8f6f3;border-radius:16px;padding:18px 22px}
-    .cert-name{font-size:16px;font-weight:600;color:#343a40;margin:0 0 4px}
-    .cert-from{font-size:14px;color:#6c757d;margin:0}
-
-    @media (hover:hover) and (pointer:fine){
-        .stat-more{max-height:0;opacity:0;overflow:hidden;margin-top:0;transition:max-height .45s ease .1s, opacity .35s ease .1s, margin-top .45s ease .1s}
-        .stats-wrap:hover .stat-more,
-        .stats-wrap:focus-within .stat-more{max-height:140px;opacity:1;margin-top:16px}
-        .stats-wrap:hover .stats-hint{visibility:hidden}
-      .job:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,.06)}
-    }
-
-    @media (hover:none),(pointer:coarse){
-        .stats-hint{display:none}
-    }
-
-    @media (max-width:860px){
-        .about-page{padding-top:110px;padding-bottom:64px}
-        .about-intro h1{font-size:28px}
-        .stats{grid-template-columns:1fr}
-        .stat-label{min-height:0}
-        .job{padding:22px}
-        .certs{grid-template-columns:1fr}
-        .about-block{margin-top:64px}
-    }
-
-    @media (prefers-reduced-motion:reduce){
-      .stat,.job,.stat-more{transition:none}
-      .stat:hover,.job:hover{transform:none}
-    }
-</style>
+    <link rel="stylesheet" href="assets/css/about.css">
 </head>
 <body data-spy="scroll" data-target=".navbar" data-offset="40">
 
