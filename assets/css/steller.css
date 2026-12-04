@@ -12445,7 +12445,7 @@ pre {
 }
 
 /* Home page project style*/
-.projects{list-style:none;margin:0;padding:0;display:grid;gap:28px;text-align:left}
+.projects{list-style:none;margin:0 -32px;padding:0;display:grid;gap:28px;text-align:left}
 
 .proj-link{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center;padding:32px;border-radius:24px;background:transparent;color:#212529;text-decoration:none;transition:background .3s ease}
 .proj-link:hover,
@@ -12479,8 +12479,8 @@ pre {
 .proj-link:focus-visible .proj-media{transform:scale(1.02);box-shadow:0 16px 32px rgba(0,0,0,.12)}
 
 @media (max-width:860px){
-    .projects{gap:16px}
-    .proj-link{grid-template-columns:1fr;gap:20px;padding:16px}
+    .projects{gap:16px;margin:0 -15px}
+    .proj-link{grid-template-columns:1fr;gap:20px;padding:15px}
     .proj-media{order:-1}
     .proj-title{font-size:22px}
     .proj-cover-text strong{font-size:22px}
