@@ -3,7 +3,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: url("../../assets/imgs/IP/IP_HeroShot.jpg") center right/cover no-repeat;
+    background: url("../../imgs/IP/IP_HeroShot.jpg") center right/cover no-repeat;
     opacity: 0.75;
     z-index: 0;
 }

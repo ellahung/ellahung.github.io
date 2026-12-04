@@ -3,7 +3,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: url("../../assets/imgs/AMP/AMP-Hero.png") center right / cover no-repeat;
+    background: url("../../imgs/AMP/AMP-Hero.png") center right / cover no-repeat;
     opacity: 0.8; /* 背景強度 */
     z-index: 0;
 }
