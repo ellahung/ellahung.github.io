@@ -194,6 +194,14 @@
     }
 }
 
+.proj-meta {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6c757d;
+    margin-bottom: 8px
+}
+
 /* about me section*/
 .about-more {
     display: inline-block;
